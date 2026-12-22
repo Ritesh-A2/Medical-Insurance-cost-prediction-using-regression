@@ -1,0 +1,2051 @@
+{
+  "summary": {
+    "total_records": 1338,
+    "total_features": 6,
+    "missing_values": 0,
+    "currency": "USD",
+    "charges": {
+      "mean": 13270.42,
+      "median": 9382.03,
+      "min": 1121.87,
+      "max": 63770.43,
+      "std": 12105.48
+    },
+    "age": {
+      "mean": 39.21,
+      "min": 18,
+      "max": 64
+    },
+    "bmi": {
+      "mean": 30.66,
+      "min": 15.96,
+      "max": 53.13
+    },
+    "smokers_count": 274,
+    "non_smokers_count": 1064
+  },
+  "feature_correlations": [
+    {
+      "feature": "smoker",
+      "correlation": 0.7873,
+      "abs_correlation": 0.7873
+    },
+    {
+      "feature": "age",
+      "correlation": 0.299,
+      "abs_correlation": 0.299
+    },
+    {
+      "feature": "bmi",
+      "correlation": 0.1983,
+      "abs_correlation": 0.1983
+    },
+    {
+      "feature": "children",
+      "correlation": 0.068,
+      "abs_correlation": 0.068
+    },
+    {
+      "feature": "sex",
+      "correlation": 0.0573,
+      "abs_correlation": 0.0573
+    },
+    {
+      "feature": "region",
+      "correlation": 0.0062,
+      "abs_correlation": 0.0062
+    }
+  ],
+  "correlation_matrix": {
+    "labels": [
+      "age",
+      "sex",
+      "bmi",
+      "children",
+      "smoker",
+      "region",
+      "charges"
+    ],
+    "values": [
+      [
+        1.0,
+        -0.0209,
+        0.1093,
+        0.0425,
+        -0.025,
+        -0.0021,
+        0.299
+      ],
+      [
+        -0.0209,
+        1.0,
+        0.0464,
+        0.0172,
+        0.0762,
+        -0.0046,
+        0.0573
+      ],
+      [
+        0.1093,
+        0.0464,
+        1.0,
+        0.0128,
+        0.0038,
+        -0.1576,
+        0.1983
+      ],
+      [
+        0.0425,
+        0.0172,
+        0.0128,
+        1.0,
+        0.0077,
+        -0.0166,
+        0.068
+      ],
+      [
+        -0.025,
+        0.0762,
+        0.0038,
+        0.0077,
+        1.0,
+        0.0022,
+        0.7873
+      ],
+      [
+        -0.0021,
+        -0.0046,
+        -0.1576,
+        -0.0166,
+        0.0022,
+        1.0,
+        0.0062
+      ],
+      [
+        0.299,
+        0.0573,
+        0.1983,
+        0.068,
+        0.7873,
+        0.0062,
+        1.0
+      ]
+    ]
+  },
+  "smoker_comparison": [
+    {
+      "group": "Non-Smoker",
+      "count": 1064,
+      "mean": 8434.27,
+      "median": 7345.41,
+      "min": 1121.87,
+      "max": 36910.61
+    },
+    {
+      "group": "Smoker",
+      "count": 274,
+      "mean": 32050.23,
+      "median": 34456.35,
+      "min": 12829.46,
+      "max": 63770.43
+    }
+  ],
+  "charges_distribution": [
+    {
+      "range": "$1k-$6k",
+      "min": 1121.87,
+      "max": 6342.59,
+      "count": 453
+    },
+    {
+      "range": "$6k-$12k",
+      "min": 6342.59,
+      "max": 11563.3,
+      "count": 362
+    },
+    {
+      "range": "$12k-$17k",
+      "min": 11563.3,
+      "max": 16784.01,
+      "count": 190
+    },
+    {
+      "range": "$17k-$22k",
+      "min": 16784.01,
+      "max": 22004.73,
+      "count": 94
+    },
+    {
+      "range": "$22k-$27k",
+      "min": 22004.73,
+      "max": 27225.44,
+      "count": 58
+    },
+    {
+      "range": "$27k-$32k",
+      "min": 27225.44,
+      "max": 32446.15,
+      "count": 27
+    },
+    {
+      "range": "$32k-$38k",
+      "min": 32446.15,
+      "max": 37666.86,
+      "count": 48
+    },
+    {
+      "range": "$38k-$43k",
+      "min": 37666.86,
+      "max": 42887.58,
+      "count": 52
+    },
+    {
+      "range": "$43k-$48k",
+      "min": 42887.58,
+      "max": 48108.29,
+      "count": 38
+    },
+    {
+      "range": "$48k-$53k",
+      "min": 48108.29,
+      "max": 53329.0,
+      "count": 11
+    },
+    {
+      "range": "$53k-$58k",
+      "min": 53329.0,
+      "max": 58549.72,
+      "count": 1
+    },
+    {
+      "range": "$58k-$64k",
+      "min": 58549.72,
+      "max": 63770.43,
+      "count": 4
+    }
+  ],
+  "region_breakdown": [
+    {
+      "region": "Northeast",
+      "count": 324,
+      "mean_charges": 13406.38
+    },
+    {
+      "region": "Northwest",
+      "count": 325,
+      "mean_charges": 12417.58
+    },
+    {
+      "region": "Southeast",
+      "count": 364,
+      "mean_charges": 14735.41
+    },
+    {
+      "region": "Southwest",
+      "count": 325,
+      "mean_charges": 12346.94
+    }
+  ],
+  "scatter_sample": [
+    {
+      "age": 37,
+      "bmi": 29.83,
+      "smoker": false,
+      "charges": 6406.41
+    },
+    {
+      "age": 37,
+      "bmi": 28.02,
+      "smoker": false,
+      "charges": 6203.9
+    },
+    {
+      "age": 55,
+      "bmi": 32.77,
+      "smoker": false,
+      "charges": 12268.63
+    },
+    {
+      "age": 23,
+      "bmi": 17.39,
+      "smoker": false,
+      "charges": 2775.19
+    },
+    {
+      "age": 31,
+      "bmi": 36.3,
+      "smoker": true,
+      "charges": 38711.0
+    },
+    {
+      "age": 62,
+      "bmi": 32.97,
+      "smoker": false,
+      "charges": 15612.19
+    },
+    {
+      "age": 31,
+      "bmi": 36.63,
+      "smoker": false,
+      "charges": 4949.76
+    },
+    {
+      "age": 37,
+      "bmi": 30.8,
+      "smoker": false,
+      "charges": 6313.76
+    },
+    {
+      "age": 28,
+      "bmi": 34.77,
+      "smoker": false,
+      "charges": 3556.92
+    },
+    {
+      "age": 36,
+      "bmi": 34.43,
+      "smoker": true,
+      "charges": 37742.58
+    },
+    {
+      "age": 40,
+      "bmi": 36.19,
+      "smoker": false,
+      "charges": 5920.1
+    },
+    {
+      "age": 28,
+      "bmi": 23.98,
+      "smoker": true,
+      "charges": 17663.14
+    },
+    {
+      "age": 58,
+      "bmi": 32.01,
+      "smoker": false,
+      "charges": 11946.63
+    },
+    {
+      "age": 37,
+      "bmi": 34.8,
+      "smoker": true,
+      "charges": 39836.52
+    },
+    {
+      "age": 45,
+      "bmi": 22.89,
+      "smoker": true,
+      "charges": 21098.55
+    },
+    {
+      "age": 55,
+      "bmi": 26.98,
+      "smoker": false,
+      "charges": 11082.58
+    },
+    {
+      "age": 59,
+      "bmi": 29.83,
+      "smoker": true,
+      "charges": 30184.94
+    },
+    {
+      "age": 56,
+      "bmi": 19.95,
+      "smoker": true,
+      "charges": 22412.65
+    },
+    {
+      "age": 38,
+      "bmi": 19.3,
+      "smoker": true,
+      "charges": 15820.7
+    },
+    {
+      "age": 19,
+      "bmi": 28.4,
+      "smoker": false,
+      "charges": 2331.52
+    },
+    {
+      "age": 29,
+      "bmi": 27.94,
+      "smoker": false,
+      "charges": 2867.12
+    },
+    {
+      "age": 63,
+      "bmi": 35.09,
+      "smoker": true,
+      "charges": 47055.53
+    },
+    {
+      "age": 18,
+      "bmi": 23.75,
+      "smoker": false,
+      "charges": 1705.62
+    },
+    {
+      "age": 32,
+      "bmi": 17.77,
+      "smoker": true,
+      "charges": 32734.19
+    },
+    {
+      "age": 53,
+      "bmi": 35.9,
+      "smoker": false,
+      "charges": 11163.57
+    },
+    {
+      "age": 20,
+      "bmi": 28.79,
+      "smoker": false,
+      "charges": 2457.21
+    },
+    {
+      "age": 22,
+      "bmi": 28.05,
+      "smoker": false,
+      "charges": 2155.68
+    },
+    {
+      "age": 30,
+      "bmi": 28.69,
+      "smoker": true,
+      "charges": 20745.99
+    },
+    {
+      "age": 29,
+      "bmi": 38.83,
+      "smoker": false,
+      "charges": 5138.26
+    },
+    {
+      "age": 35,
+      "bmi": 24.13,
+      "smoker": false,
+      "charges": 5125.22
+    },
+    {
+      "age": 50,
+      "bmi": 27.83,
+      "smoker": false,
+      "charges": 19749.38
+    },
+    {
+      "age": 42,
+      "bmi": 26.6,
+      "smoker": true,
+      "charges": 21348.71
+    },
+    {
+      "age": 18,
+      "bmi": 36.85,
+      "smoker": true,
+      "charges": 36149.48
+    },
+    {
+      "age": 27,
+      "bmi": 18.91,
+      "smoker": false,
+      "charges": 4827.9
+    },
+    {
+      "age": 46,
+      "bmi": 28.9,
+      "smoker": false,
+      "charges": 8823.28
+    },
+    {
+      "age": 41,
+      "bmi": 33.16,
+      "smoker": false,
+      "charges": 8538.29
+    },
+    {
+      "age": 58,
+      "bmi": 28.59,
+      "smoker": false,
+      "charges": 11735.88
+    },
+    {
+      "age": 36,
+      "bmi": 41.9,
+      "smoker": true,
+      "charges": 43753.34
+    },
+    {
+      "age": 30,
+      "bmi": 30.9,
+      "smoker": false,
+      "charges": 5325.65
+    },
+    {
+      "age": 56,
+      "bmi": 26.6,
+      "smoker": false,
+      "charges": 12044.34
+    },
+    {
+      "age": 39,
+      "bmi": 32.8,
+      "smoker": false,
+      "charges": 5649.72
+    },
+    {
+      "age": 51,
+      "bmi": 18.05,
+      "smoker": false,
+      "charges": 9644.25
+    },
+    {
+      "age": 48,
+      "bmi": 32.23,
+      "smoker": false,
+      "charges": 8871.15
+    },
+    {
+      "age": 27,
+      "bmi": 36.08,
+      "smoker": true,
+      "charges": 37133.9
+    },
+    {
+      "age": 20,
+      "bmi": 33.0,
+      "smoker": false,
+      "charges": 1980.07
+    },
+    {
+      "age": 24,
+      "bmi": 28.5,
+      "smoker": false,
+      "charges": 3537.7
+    },
+    {
+      "age": 34,
+      "bmi": 26.73,
+      "smoker": false,
+      "charges": 5002.78
+    },
+    {
+      "age": 53,
+      "bmi": 33.25,
+      "smoker": false,
+      "charges": 10564.88
+    },
+    {
+      "age": 42,
+      "bmi": 24.64,
+      "smoker": true,
+      "charges": 19515.54
+    },
+    {
+      "age": 58,
+      "bmi": 41.91,
+      "smoker": false,
+      "charges": 24227.34
+    },
+    {
+      "age": 59,
+      "bmi": 27.83,
+      "smoker": false,
+      "charges": 14001.29
+    },
+    {
+      "age": 55,
+      "bmi": 26.8,
+      "smoker": false,
+      "charges": 35160.13
+    },
+    {
+      "age": 40,
+      "bmi": 35.3,
+      "smoker": false,
+      "charges": 7196.87
+    },
+    {
+      "age": 27,
+      "bmi": 30.3,
+      "smoker": false,
+      "charges": 4260.74
+    },
+    {
+      "age": 55,
+      "bmi": 25.36,
+      "smoker": false,
+      "charges": 13047.33
+    },
+    {
+      "age": 50,
+      "bmi": 34.2,
+      "smoker": true,
+      "charges": 42856.84
+    },
+    {
+      "age": 22,
+      "bmi": 24.3,
+      "smoker": false,
+      "charges": 2150.47
+    },
+    {
+      "age": 52,
+      "bmi": 31.2,
+      "smoker": false,
+      "charges": 9625.92
+    },
+    {
+      "age": 25,
+      "bmi": 45.54,
+      "smoker": true,
+      "charges": 42112.24
+    },
+    {
+      "age": 31,
+      "bmi": 34.39,
+      "smoker": true,
+      "charges": 38746.36
+    },
+    {
+      "age": 44,
+      "bmi": 27.64,
+      "smoker": false,
+      "charges": 7421.19
+    },
+    {
+      "age": 27,
+      "bmi": 23.21,
+      "smoker": false,
+      "charges": 3561.89
+    },
+    {
+      "age": 64,
+      "bmi": 33.8,
+      "smoker": true,
+      "charges": 47928.03
+    },
+    {
+      "age": 61,
+      "bmi": 36.38,
+      "smoker": true,
+      "charges": 48517.56
+    },
+    {
+      "age": 43,
+      "bmi": 35.72,
+      "smoker": false,
+      "charges": 19144.58
+    },
+    {
+      "age": 62,
+      "bmi": 30.02,
+      "smoker": false,
+      "charges": 13352.1
+    },
+    {
+      "age": 19,
+      "bmi": 27.84,
+      "smoker": false,
+      "charges": 1635.73
+    },
+    {
+      "age": 50,
+      "bmi": 25.6,
+      "smoker": false,
+      "charges": 8932.08
+    },
+    {
+      "age": 46,
+      "bmi": 27.6,
+      "smoker": false,
+      "charges": 24603.05
+    },
+    {
+      "age": 46,
+      "bmi": 43.89,
+      "smoker": false,
+      "charges": 8944.12
+    },
+    {
+      "age": 18,
+      "bmi": 20.79,
+      "smoker": false,
+      "charges": 1607.51
+    },
+    {
+      "age": 21,
+      "bmi": 26.4,
+      "smoker": false,
+      "charges": 2597.78
+    },
+    {
+      "age": 44,
+      "bmi": 32.02,
+      "smoker": false,
+      "charges": 8116.27
+    },
+    {
+      "age": 61,
+      "bmi": 21.09,
+      "smoker": false,
+      "charges": 13415.04
+    },
+    {
+      "age": 27,
+      "bmi": 17.95,
+      "smoker": true,
+      "charges": 15006.58
+    },
+    {
+      "age": 35,
+      "bmi": 43.34,
+      "smoker": false,
+      "charges": 5846.92
+    },
+    {
+      "age": 19,
+      "bmi": 34.4,
+      "smoker": false,
+      "charges": 1261.86
+    },
+    {
+      "age": 58,
+      "bmi": 39.05,
+      "smoker": false,
+      "charges": 11856.41
+    },
+    {
+      "age": 50,
+      "bmi": 25.36,
+      "smoker": false,
+      "charges": 30284.64
+    },
+    {
+      "age": 48,
+      "bmi": 35.62,
+      "smoker": false,
+      "charges": 10736.87
+    },
+    {
+      "age": 49,
+      "bmi": 31.35,
+      "smoker": false,
+      "charges": 9290.14
+    },
+    {
+      "age": 46,
+      "bmi": 32.3,
+      "smoker": false,
+      "charges": 9411.0
+    },
+    {
+      "age": 21,
+      "bmi": 31.02,
+      "smoker": false,
+      "charges": 16586.5
+    },
+    {
+      "age": 49,
+      "bmi": 32.3,
+      "smoker": false,
+      "charges": 10269.46
+    },
+    {
+      "age": 32,
+      "bmi": 30.03,
+      "smoker": false,
+      "charges": 4074.45
+    },
+    {
+      "age": 63,
+      "bmi": 26.98,
+      "smoker": true,
+      "charges": 28950.47
+    },
+    {
+      "age": 25,
+      "bmi": 30.59,
+      "smoker": false,
+      "charges": 2727.4
+    },
+    {
+      "age": 38,
+      "bmi": 27.27,
+      "smoker": false,
+      "charges": 6555.07
+    },
+    {
+      "age": 21,
+      "bmi": 16.82,
+      "smoker": false,
+      "charges": 3167.46
+    },
+    {
+      "age": 52,
+      "bmi": 46.75,
+      "smoker": false,
+      "charges": 12592.53
+    },
+    {
+      "age": 33,
+      "bmi": 33.5,
+      "smoker": true,
+      "charges": 37079.37
+    },
+    {
+      "age": 45,
+      "bmi": 33.1,
+      "smoker": false,
+      "charges": 7345.08
+    },
+    {
+      "age": 30,
+      "bmi": 24.13,
+      "smoker": false,
+      "charges": 4032.24
+    },
+    {
+      "age": 20,
+      "bmi": 29.73,
+      "smoker": false,
+      "charges": 1769.53
+    },
+    {
+      "age": 57,
+      "bmi": 30.5,
+      "smoker": false,
+      "charges": 11840.78
+    },
+    {
+      "age": 56,
+      "bmi": 33.82,
+      "smoker": false,
+      "charges": 12643.38
+    },
+    {
+      "age": 47,
+      "bmi": 33.34,
+      "smoker": false,
+      "charges": 20878.78
+    },
+    {
+      "age": 24,
+      "bmi": 28.5,
+      "smoker": true,
+      "charges": 35147.53
+    },
+    {
+      "age": 49,
+      "bmi": 37.51,
+      "smoker": false,
+      "charges": 9304.7
+    },
+    {
+      "age": 18,
+      "bmi": 31.35,
+      "smoker": false,
+      "charges": 1622.19
+    },
+    {
+      "age": 51,
+      "bmi": 39.5,
+      "smoker": false,
+      "charges": 9880.07
+    },
+    {
+      "age": 44,
+      "bmi": 38.06,
+      "smoker": true,
+      "charges": 48885.14
+    },
+    {
+      "age": 53,
+      "bmi": 31.16,
+      "smoker": false,
+      "charges": 10461.98
+    },
+    {
+      "age": 61,
+      "bmi": 25.08,
+      "smoker": false,
+      "charges": 24513.09
+    },
+    {
+      "age": 51,
+      "bmi": 23.21,
+      "smoker": true,
+      "charges": 22218.11
+    },
+    {
+      "age": 57,
+      "bmi": 28.7,
+      "smoker": false,
+      "charges": 11455.28
+    },
+    {
+      "age": 39,
+      "bmi": 28.3,
+      "smoker": true,
+      "charges": 21082.16
+    },
+    {
+      "age": 35,
+      "bmi": 31.0,
+      "smoker": false,
+      "charges": 5240.77
+    },
+    {
+      "age": 50,
+      "bmi": 27.36,
+      "smoker": false,
+      "charges": 25656.58
+    },
+    {
+      "age": 46,
+      "bmi": 39.42,
+      "smoker": false,
+      "charges": 8342.91
+    },
+    {
+      "age": 18,
+      "bmi": 25.46,
+      "smoker": false,
+      "charges": 1708.0
+    },
+    {
+      "age": 64,
+      "bmi": 40.48,
+      "smoker": false,
+      "charges": 13831.12
+    },
+    {
+      "age": 34,
+      "bmi": 38.0,
+      "smoker": false,
+      "charges": 6196.45
+    },
+    {
+      "age": 20,
+      "bmi": 31.79,
+      "smoker": false,
+      "charges": 3056.39
+    },
+    {
+      "age": 54,
+      "bmi": 30.21,
+      "smoker": false,
+      "charges": 10231.5
+    },
+    {
+      "age": 28,
+      "bmi": 35.44,
+      "smoker": false,
+      "charges": 3268.85
+    },
+    {
+      "age": 54,
+      "bmi": 46.7,
+      "smoker": false,
+      "charges": 11538.42
+    },
+    {
+      "age": 43,
+      "bmi": 46.2,
+      "smoker": true,
+      "charges": 45863.21
+    },
+    {
+      "age": 32,
+      "bmi": 28.93,
+      "smoker": false,
+      "charges": 3972.92
+    },
+    {
+      "age": 62,
+      "bmi": 21.4,
+      "smoker": false,
+      "charges": 12957.12
+    },
+    {
+      "age": 46,
+      "bmi": 19.95,
+      "smoker": false,
+      "charges": 9193.84
+    },
+    {
+      "age": 54,
+      "bmi": 32.68,
+      "smoker": false,
+      "charges": 10923.93
+    },
+    {
+      "age": 27,
+      "bmi": 30.5,
+      "smoker": false,
+      "charges": 2494.02
+    },
+    {
+      "age": 49,
+      "bmi": 31.9,
+      "smoker": false,
+      "charges": 11552.9
+    },
+    {
+      "age": 57,
+      "bmi": 34.3,
+      "smoker": false,
+      "charges": 13224.06
+    },
+    {
+      "age": 19,
+      "bmi": 30.59,
+      "smoker": false,
+      "charges": 1639.56
+    },
+    {
+      "age": 39,
+      "bmi": 45.43,
+      "smoker": false,
+      "charges": 6356.27
+    },
+    {
+      "age": 32,
+      "bmi": 23.65,
+      "smoker": false,
+      "charges": 17626.24
+    },
+    {
+      "age": 21,
+      "bmi": 20.23,
+      "smoker": false,
+      "charges": 3861.21
+    },
+    {
+      "age": 34,
+      "bmi": 30.21,
+      "smoker": true,
+      "charges": 43943.88
+    },
+    {
+      "age": 41,
+      "bmi": 40.26,
+      "smoker": false,
+      "charges": 5709.16
+    },
+    {
+      "age": 43,
+      "bmi": 32.6,
+      "smoker": false,
+      "charges": 7441.5
+    },
+    {
+      "age": 19,
+      "bmi": 28.31,
+      "smoker": true,
+      "charges": 17468.98
+    },
+    {
+      "age": 27,
+      "bmi": 25.18,
+      "smoker": false,
+      "charges": 3558.62
+    },
+    {
+      "age": 59,
+      "bmi": 23.66,
+      "smoker": true,
+      "charges": 25678.78
+    },
+    {
+      "age": 47,
+      "bmi": 29.37,
+      "smoker": false,
+      "charges": 8547.69
+    },
+    {
+      "age": 20,
+      "bmi": 33.0,
+      "smoker": false,
+      "charges": 1880.07
+    },
+    {
+      "age": 33,
+      "bmi": 42.46,
+      "smoker": false,
+      "charges": 11326.71
+    },
+    {
+      "age": 58,
+      "bmi": 38.0,
+      "smoker": false,
+      "charges": 11365.95
+    },
+    {
+      "age": 53,
+      "bmi": 36.1,
+      "smoker": false,
+      "charges": 10085.85
+    },
+    {
+      "age": 40,
+      "bmi": 22.7,
+      "smoker": false,
+      "charges": 7173.36
+    },
+    {
+      "age": 35,
+      "bmi": 38.09,
+      "smoker": false,
+      "charges": 24915.05
+    },
+    {
+      "age": 56,
+      "bmi": 33.66,
+      "smoker": false,
+      "charges": 12949.16
+    },
+    {
+      "age": 61,
+      "bmi": 33.91,
+      "smoker": false,
+      "charges": 13143.86
+    },
+    {
+      "age": 40,
+      "bmi": 23.37,
+      "smoker": false,
+      "charges": 8252.28
+    },
+    {
+      "age": 18,
+      "bmi": 28.5,
+      "smoker": false,
+      "charges": 1712.23
+    },
+    {
+      "age": 52,
+      "bmi": 25.3,
+      "smoker": true,
+      "charges": 24667.42
+    },
+    {
+      "age": 26,
+      "bmi": 42.4,
+      "smoker": false,
+      "charges": 3410.32
+    },
+    {
+      "age": 27,
+      "bmi": 33.16,
+      "smoker": false,
+      "charges": 4058.71
+    },
+    {
+      "age": 37,
+      "bmi": 46.53,
+      "smoker": false,
+      "charges": 6435.62
+    },
+    {
+      "age": 49,
+      "bmi": 28.7,
+      "smoker": false,
+      "charges": 8703.46
+    },
+    {
+      "age": 30,
+      "bmi": 31.57,
+      "smoker": false,
+      "charges": 4837.58
+    },
+    {
+      "age": 21,
+      "bmi": 17.4,
+      "smoker": false,
+      "charges": 2585.27
+    },
+    {
+      "age": 19,
+      "bmi": 20.3,
+      "smoker": false,
+      "charges": 1242.26
+    },
+    {
+      "age": 53,
+      "bmi": 26.41,
+      "smoker": false,
+      "charges": 11244.38
+    },
+    {
+      "age": 20,
+      "bmi": 32.4,
+      "smoker": false,
+      "charges": 2362.23
+    },
+    {
+      "age": 27,
+      "bmi": 34.8,
+      "smoker": false,
+      "charges": 3578.0
+    },
+    {
+      "age": 49,
+      "bmi": 28.69,
+      "smoker": false,
+      "charges": 10264.44
+    },
+    {
+      "age": 31,
+      "bmi": 30.5,
+      "smoker": false,
+      "charges": 6113.23
+    },
+    {
+      "age": 58,
+      "bmi": 33.44,
+      "smoker": false,
+      "charges": 12231.61
+    },
+    {
+      "age": 19,
+      "bmi": 35.4,
+      "smoker": false,
+      "charges": 1263.25
+    },
+    {
+      "age": 41,
+      "bmi": 28.41,
+      "smoker": false,
+      "charges": 6664.69
+    },
+    {
+      "age": 41,
+      "bmi": 36.08,
+      "smoker": false,
+      "charges": 6781.35
+    },
+    {
+      "age": 48,
+      "bmi": 27.27,
+      "smoker": false,
+      "charges": 9447.25
+    },
+    {
+      "age": 37,
+      "bmi": 38.39,
+      "smoker": true,
+      "charges": 40419.02
+    },
+    {
+      "age": 27,
+      "bmi": 29.15,
+      "smoker": true,
+      "charges": 18246.5
+    },
+    {
+      "age": 19,
+      "bmi": 21.75,
+      "smoker": false,
+      "charges": 1627.28
+    },
+    {
+      "age": 47,
+      "bmi": 36.0,
+      "smoker": false,
+      "charges": 8556.91
+    },
+    {
+      "age": 28,
+      "bmi": 30.88,
+      "smoker": false,
+      "charges": 3062.51
+    },
+    {
+      "age": 31,
+      "bmi": 27.64,
+      "smoker": false,
+      "charges": 5031.27
+    },
+    {
+      "age": 47,
+      "bmi": 27.83,
+      "smoker": true,
+      "charges": 23065.42
+    },
+    {
+      "age": 30,
+      "bmi": 37.43,
+      "smoker": false,
+      "charges": 5428.73
+    },
+    {
+      "age": 18,
+      "bmi": 38.17,
+      "smoker": true,
+      "charges": 36307.8
+    },
+    {
+      "age": 23,
+      "bmi": 35.2,
+      "smoker": false,
+      "charges": 2416.95
+    },
+    {
+      "age": 33,
+      "bmi": 27.1,
+      "smoker": true,
+      "charges": 19040.88
+    },
+    {
+      "age": 45,
+      "bmi": 25.18,
+      "smoker": false,
+      "charges": 9095.07
+    },
+    {
+      "age": 44,
+      "bmi": 36.48,
+      "smoker": false,
+      "charges": 12797.21
+    },
+    {
+      "age": 19,
+      "bmi": 28.88,
+      "smoker": true,
+      "charges": 17748.51
+    },
+    {
+      "age": 51,
+      "bmi": 33.33,
+      "smoker": false,
+      "charges": 10560.49
+    },
+    {
+      "age": 21,
+      "bmi": 36.86,
+      "smoker": false,
+      "charges": 1917.32
+    },
+    {
+      "age": 39,
+      "bmi": 41.8,
+      "smoker": false,
+      "charges": 5662.23
+    },
+    {
+      "age": 30,
+      "bmi": 22.89,
+      "smoker": false,
+      "charges": 4719.52
+    },
+    {
+      "age": 42,
+      "bmi": 26.18,
+      "smoker": false,
+      "charges": 7046.72
+    },
+    {
+      "age": 64,
+      "bmi": 35.97,
+      "smoker": false,
+      "charges": 14313.85
+    },
+    {
+      "age": 23,
+      "bmi": 26.51,
+      "smoker": false,
+      "charges": 1815.88
+    },
+    {
+      "age": 40,
+      "bmi": 41.42,
+      "smoker": false,
+      "charges": 28476.73
+    },
+    {
+      "age": 25,
+      "bmi": 25.84,
+      "smoker": false,
+      "charges": 3309.79
+    },
+    {
+      "age": 20,
+      "bmi": 31.46,
+      "smoker": false,
+      "charges": 1877.93
+    },
+    {
+      "age": 47,
+      "bmi": 26.12,
+      "smoker": true,
+      "charges": 23401.31
+    },
+    {
+      "age": 33,
+      "bmi": 35.53,
+      "smoker": true,
+      "charges": 55135.4
+    },
+    {
+      "age": 36,
+      "bmi": 28.02,
+      "smoker": true,
+      "charges": 20773.63
+    },
+    {
+      "age": 41,
+      "bmi": 30.78,
+      "smoker": true,
+      "charges": 39597.41
+    },
+    {
+      "age": 63,
+      "bmi": 33.1,
+      "smoker": false,
+      "charges": 13393.76
+    },
+    {
+      "age": 58,
+      "bmi": 34.39,
+      "smoker": false,
+      "charges": 11743.93
+    },
+    {
+      "age": 21,
+      "bmi": 31.1,
+      "smoker": false,
+      "charges": 1526.31
+    },
+    {
+      "age": 60,
+      "bmi": 32.45,
+      "smoker": true,
+      "charges": 45008.96
+    },
+    {
+      "age": 51,
+      "bmi": 34.2,
+      "smoker": false,
+      "charges": 9872.7
+    },
+    {
+      "age": 37,
+      "bmi": 30.78,
+      "smoker": true,
+      "charges": 37270.15
+    },
+    {
+      "age": 49,
+      "bmi": 23.84,
+      "smoker": true,
+      "charges": 24106.91
+    },
+    {
+      "age": 40,
+      "bmi": 29.9,
+      "smoker": false,
+      "charges": 6600.36
+    },
+    {
+      "age": 25,
+      "bmi": 24.3,
+      "smoker": false,
+      "charges": 4391.65
+    },
+    {
+      "age": 26,
+      "bmi": 29.48,
+      "smoker": false,
+      "charges": 3392.37
+    },
+    {
+      "age": 23,
+      "bmi": 28.12,
+      "smoker": false,
+      "charges": 2690.11
+    },
+    {
+      "age": 33,
+      "bmi": 33.44,
+      "smoker": false,
+      "charges": 6653.79
+    },
+    {
+      "age": 21,
+      "bmi": 22.14,
+      "smoker": false,
+      "charges": 2585.85
+    },
+    {
+      "age": 57,
+      "bmi": 28.98,
+      "smoker": true,
+      "charges": 27218.44
+    },
+    {
+      "age": 36,
+      "bmi": 30.02,
+      "smoker": false,
+      "charges": 5272.18
+    },
+    {
+      "age": 64,
+      "bmi": 26.89,
+      "smoker": true,
+      "charges": 29330.98
+    },
+    {
+      "age": 36,
+      "bmi": 29.04,
+      "smoker": false,
+      "charges": 7243.81
+    },
+    {
+      "age": 47,
+      "bmi": 38.94,
+      "smoker": true,
+      "charges": 44202.65
+    },
+    {
+      "age": 43,
+      "bmi": 20.05,
+      "smoker": true,
+      "charges": 19798.05
+    },
+    {
+      "age": 19,
+      "bmi": 25.55,
+      "smoker": false,
+      "charges": 2221.56
+    },
+    {
+      "age": 49,
+      "bmi": 22.52,
+      "smoker": false,
+      "charges": 8688.86
+    },
+    {
+      "age": 32,
+      "bmi": 24.6,
+      "smoker": true,
+      "charges": 17496.31
+    },
+    {
+      "age": 22,
+      "bmi": 28.31,
+      "smoker": false,
+      "charges": 2639.04
+    },
+    {
+      "age": 18,
+      "bmi": 31.73,
+      "smoker": true,
+      "charges": 33732.69
+    },
+    {
+      "age": 43,
+      "bmi": 26.89,
+      "smoker": true,
+      "charges": 21774.32
+    },
+    {
+      "age": 61,
+      "bmi": 28.2,
+      "smoker": false,
+      "charges": 13041.92
+    },
+    {
+      "age": 38,
+      "bmi": 31.0,
+      "smoker": false,
+      "charges": 5488.26
+    },
+    {
+      "age": 34,
+      "bmi": 35.81,
+      "smoker": false,
+      "charges": 4320.41
+    },
+    {
+      "age": 46,
+      "bmi": 25.8,
+      "smoker": false,
+      "charges": 10096.97
+    },
+    {
+      "age": 32,
+      "bmi": 37.18,
+      "smoker": false,
+      "charges": 4673.39
+    },
+    {
+      "age": 18,
+      "bmi": 26.18,
+      "smoker": false,
+      "charges": 2304.0
+    },
+    {
+      "age": 53,
+      "bmi": 29.48,
+      "smoker": false,
+      "charges": 9487.64
+    },
+    {
+      "age": 42,
+      "bmi": 31.25,
+      "smoker": false,
+      "charges": 6358.78
+    },
+    {
+      "age": 51,
+      "bmi": 42.9,
+      "smoker": true,
+      "charges": 47462.89
+    },
+    {
+      "age": 30,
+      "bmi": 28.41,
+      "smoker": false,
+      "charges": 4527.18
+    },
+    {
+      "age": 52,
+      "bmi": 36.77,
+      "smoker": false,
+      "charges": 26467.1
+    },
+    {
+      "age": 39,
+      "bmi": 34.32,
+      "smoker": false,
+      "charges": 8596.83
+    },
+    {
+      "age": 34,
+      "bmi": 23.56,
+      "smoker": false,
+      "charges": 4992.38
+    },
+    {
+      "age": 19,
+      "bmi": 40.5,
+      "smoker": false,
+      "charges": 1759.34
+    },
+    {
+      "age": 29,
+      "bmi": 22.89,
+      "smoker": true,
+      "charges": 16138.76
+    },
+    {
+      "age": 54,
+      "bmi": 25.46,
+      "smoker": false,
+      "charges": 25517.11
+    },
+    {
+      "age": 20,
+      "bmi": 30.11,
+      "smoker": false,
+      "charges": 4915.06
+    },
+    {
+      "age": 45,
+      "bmi": 27.64,
+      "smoker": false,
+      "charges": 28340.19
+    },
+    {
+      "age": 27,
+      "bmi": 20.05,
+      "smoker": true,
+      "charges": 16420.49
+    },
+    {
+      "age": 30,
+      "bmi": 22.99,
+      "smoker": true,
+      "charges": 17361.77
+    },
+    {
+      "age": 48,
+      "bmi": 22.8,
+      "smoker": false,
+      "charges": 8269.04
+    },
+    {
+      "age": 61,
+      "bmi": 33.33,
+      "smoker": false,
+      "charges": 36580.28
+    },
+    {
+      "age": 48,
+      "bmi": 32.3,
+      "smoker": false,
+      "charges": 8765.25
+    },
+    {
+      "age": 26,
+      "bmi": 34.2,
+      "smoker": false,
+      "charges": 3987.93
+    },
+    {
+      "age": 47,
+      "bmi": 36.08,
+      "smoker": true,
+      "charges": 42211.14
+    },
+    {
+      "age": 47,
+      "bmi": 45.32,
+      "smoker": false,
+      "charges": 8569.86
+    },
+    {
+      "age": 46,
+      "bmi": 23.66,
+      "smoker": true,
+      "charges": 21677.28
+    },
+    {
+      "age": 49,
+      "bmi": 29.83,
+      "smoker": false,
+      "charges": 9288.03
+    },
+    {
+      "age": 48,
+      "bmi": 37.29,
+      "smoker": false,
+      "charges": 8978.19
+    },
+    {
+      "age": 37,
+      "bmi": 37.07,
+      "smoker": true,
+      "charges": 39871.7
+    },
+    {
+      "age": 54,
+      "bmi": 28.88,
+      "smoker": false,
+      "charges": 12096.65
+    },
+    {
+      "age": 57,
+      "bmi": 31.54,
+      "smoker": false,
+      "charges": 11353.23
+    },
+    {
+      "age": 23,
+      "bmi": 32.7,
+      "smoker": false,
+      "charges": 3591.48
+    },
+    {
+      "age": 51,
+      "bmi": 34.96,
+      "smoker": true,
+      "charges": 44641.2
+    },
+    {
+      "age": 45,
+      "bmi": 20.35,
+      "smoker": false,
+      "charges": 8605.36
+    },
+    {
+      "age": 28,
+      "bmi": 26.32,
+      "smoker": false,
+      "charges": 5312.17
+    },
+    {
+      "age": 33,
+      "bmi": 35.75,
+      "smoker": true,
+      "charges": 38282.75
+    },
+    {
+      "age": 55,
+      "bmi": 29.9,
+      "smoker": false,
+      "charges": 10214.64
+    },
+    {
+      "age": 28,
+      "bmi": 33.82,
+      "smoker": false,
+      "charges": 19673.34
+    },
+    {
+      "age": 50,
+      "bmi": 28.12,
+      "smoker": false,
+      "charges": 11085.59
+    },
+    {
+      "age": 39,
+      "bmi": 32.34,
+      "smoker": false,
+      "charges": 6338.08
+    },
+    {
+      "age": 20,
+      "bmi": 30.59,
+      "smoker": false,
+      "charges": 2459.72
+    },
+    {
+      "age": 32,
+      "bmi": 41.1,
+      "smoker": false,
+      "charges": 3989.84
+    },
+    {
+      "age": 41,
+      "bmi": 28.31,
+      "smoker": false,
+      "charges": 7153.55
+    },
+    {
+      "age": 29,
+      "bmi": 32.11,
+      "smoker": false,
+      "charges": 4433.92
+    },
+    {
+      "age": 52,
+      "bmi": 24.13,
+      "smoker": true,
+      "charges": 23887.66
+    },
+    {
+      "age": 40,
+      "bmi": 27.4,
+      "smoker": false,
+      "charges": 6496.89
+    },
+    {
+      "age": 23,
+      "bmi": 34.87,
+      "smoker": false,
+      "charges": 2899.49
+    },
+    {
+      "age": 31,
+      "bmi": 29.81,
+      "smoker": true,
+      "charges": 19350.37
+    },
+    {
+      "age": 42,
+      "bmi": 41.33,
+      "smoker": false,
+      "charges": 7650.77
+    },
+    {
+      "age": 48,
+      "bmi": 27.36,
+      "smoker": false,
+      "charges": 9447.38
+    },
+    {
+      "age": 43,
+      "bmi": 25.27,
+      "smoker": true,
+      "charges": 21771.34
+    },
+    {
+      "age": 31,
+      "bmi": 32.77,
+      "smoker": false,
+      "charges": 5327.4
+    },
+    {
+      "age": 31,
+      "bmi": 21.75,
+      "smoker": false,
+      "charges": 4134.08
+    },
+    {
+      "age": 37,
+      "bmi": 24.32,
+      "smoker": false,
+      "charges": 6198.75
+    },
+    {
+      "age": 18,
+      "bmi": 27.28,
+      "smoker": true,
+      "charges": 18223.45
+    },
+    {
+      "age": 59,
+      "bmi": 34.8,
+      "smoker": false,
+      "charges": 36910.61
+    },
+    {
+      "age": 36,
+      "bmi": 33.4,
+      "smoker": true,
+      "charges": 38415.47
+    },
+    {
+      "age": 36,
+      "bmi": 30.88,
+      "smoker": false,
+      "charges": 5373.36
+    },
+    {
+      "age": 58,
+      "bmi": 30.3,
+      "smoker": false,
+      "charges": 11938.26
+    },
+    {
+      "age": 58,
+      "bmi": 23.3,
+      "smoker": false,
+      "charges": 11345.52
+    },
+    {
+      "age": 37,
+      "bmi": 22.7,
+      "smoker": false,
+      "charges": 6985.51
+    },
+    {
+      "age": 64,
+      "bmi": 36.96,
+      "smoker": true,
+      "charges": 49577.66
+    },
+    {
+      "age": 18,
+      "bmi": 33.33,
+      "smoker": false,
+      "charges": 1135.94
+    },
+    {
+      "age": 18,
+      "bmi": 39.82,
+      "smoker": false,
+      "charges": 1633.96
+    },
+    {
+      "age": 32,
+      "bmi": 33.63,
+      "smoker": true,
+      "charges": 37607.53
+    },
+    {
+      "age": 54,
+      "bmi": 27.64,
+      "smoker": false,
+      "charges": 11305.93
+    },
+    {
+      "age": 32,
+      "bmi": 20.52,
+      "smoker": false,
+      "charges": 4544.23
+    },
+    {
+      "age": 45,
+      "bmi": 27.5,
+      "smoker": false,
+      "charges": 8615.3
+    },
+    {
+      "age": 26,
+      "bmi": 27.06,
+      "smoker": true,
+      "charges": 17043.34
+    },
+    {
+      "age": 25,
+      "bmi": 26.79,
+      "smoker": false,
+      "charges": 4189.11
+    },
+    {
+      "age": 48,
+      "bmi": 33.33,
+      "smoker": false,
+      "charges": 8283.68
+    },
+    {
+      "age": 18,
+      "bmi": 30.03,
+      "smoker": false,
+      "charges": 1720.35
+    },
+    {
+      "age": 44,
+      "bmi": 34.32,
+      "smoker": false,
+      "charges": 7147.47
+    },
+    {
+      "age": 58,
+      "bmi": 25.18,
+      "smoker": false,
+      "charges": 11931.13
+    },
+    {
+      "age": 18,
+      "bmi": 26.12,
+      "smoker": false,
+      "charges": 1708.93
+    },
+    {
+      "age": 43,
+      "bmi": 27.8,
+      "smoker": true,
+      "charges": 37829.72
+    },
+    {
+      "age": 24,
+      "bmi": 27.72,
+      "smoker": false,
+      "charges": 2464.62
+    },
+    {
+      "age": 29,
+      "bmi": 21.85,
+      "smoker": true,
+      "charges": 16115.3
+    },
+    {
+      "age": 30,
+      "bmi": 23.66,
+      "smoker": true,
+      "charges": 18765.88
+    },
+    {
+      "age": 18,
+      "bmi": 28.31,
+      "smoker": false,
+      "charges": 11272.33
+    },
+    {
+      "age": 18,
+      "bmi": 53.13,
+      "smoker": false,
+      "charges": 1163.46
+    },
+    {
+      "age": 62,
+      "bmi": 38.83,
+      "smoker": false,
+      "charges": 12981.35
+    }
+  ]
+}

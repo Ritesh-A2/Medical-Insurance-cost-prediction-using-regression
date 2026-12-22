@@ -1,0 +1,248 @@
+{
+  "generated_at": "2026-12-22T15:35:10.204389+00:00",
+  "currency": "USD",
+  "currency_symbol": "$",
+  "random_seed": 42,
+  "train_ratio": 0.8,
+  "train_samples": 1070,
+  "test_samples": 268,
+  "total_samples": 1338,
+  "best_model": "polynomial",
+  "best_model_criterion": "Highest test-set R\u00b2 score (equivalently lowest RMSE on shared 80/20 split).",
+  "corrections_applied": [
+    "Used a fixed random seed (42) so all 5 models are trained and evaluated on the identical 80/20 split for fair comparison.",
+    "Excluded the intercept/bias term (w\u2080) from L2 (Ridge) and L1 (Lasso) regularization penalties.",
+    "Added defensive zero-variance guard during z-score normalization; fit scalers strictly on training data to prevent leakage.",
+    "Note: Original notebooks used only smoker (Simple) and smoker/age/bmi (+ bmi\u00b2 for Polynomial) \u2014 unused features sex, children, and region are not fed into these models."
+  ],
+  "models": [
+    {
+      "key": "simple_linear",
+      "name": "Simple Linear Regression",
+      "notebook": "4. Linear_regression.ipynb",
+      "description": "Single-feature baseline using smoking status, selected via lowest single-feature MSE in feature selection.",
+      "equation": "\u0177 = w\u2080 + w\u2081\u00b7smoker_norm",
+      "feature_names": [
+        "smoker"
+      ],
+      "input_fields": [
+        "smoker"
+      ],
+      "derived_features": [],
+      "learning_rate": 0.01,
+      "epochs": 3000,
+      "regularization": "none",
+      "alpha": 0.0,
+      "penalize_intercept": false,
+      "artifact_file": "simple_linear.npz",
+      "metrics": {
+        "mse": 53386346.73,
+        "rmse": 7306.6,
+        "mae": 5688.08,
+        "r2": 0.666589
+      },
+      "train_metrics": {
+        "mse": 56360262.66,
+        "rmse": 7507.35,
+        "mae": 5693.06,
+        "r2": 0.606227
+      },
+      "weights": {
+        "bias": -0.0,
+        "smoker": 0.778606
+      },
+      "sample_predictions": {
+        "non_smoker_30_24": 8663.71,
+        "smoker_45_32": 31951.12
+      }
+    },
+    {
+      "key": "multiple_linear",
+      "name": "Multiple Linear Regression",
+      "notebook": "5. Multiple_feature_Linear_regression.ipynb",
+      "description": "Multivariate linear model using the top three features identified in feature selection: smoker, age, and BMI.",
+      "equation": "\u0177 = w\u2080 + w\u2081\u00b7smoker_norm + w\u2082\u00b7age_norm + w\u2083\u00b7bmi_norm",
+      "feature_names": [
+        "smoker",
+        "age",
+        "bmi"
+      ],
+      "input_fields": [
+        "smoker",
+        "age",
+        "bmi"
+      ],
+      "derived_features": [],
+      "learning_rate": 0.01,
+      "epochs": 4000,
+      "regularization": "none",
+      "alpha": 0.0,
+      "penalize_intercept": false,
+      "artifact_file": "multiple_linear.npz",
+      "metrics": {
+        "mse": 32790902.07,
+        "rmse": 5726.33,
+        "mae": 4110.21,
+        "r2": 0.795213
+      },
+      "train_metrics": {
+        "mse": 38094616.62,
+        "rmse": 6172.08,
+        "mae": 4303.9,
+        "r2": 0.733844
+      },
+      "weights": {
+        "bias": -0.0,
+        "smoker": 0.786215,
+        "age": 0.30449,
+        "bmi": 0.165049
+      },
+      "sample_predictions": {
+        "non_smoker_30_24": 4036.81,
+        "smoker_45_32": 34003.14
+      }
+    },
+    {
+      "key": "polynomial",
+      "name": "Polynomial Regression",
+      "notebook": "6. Polynomial_regression.ipynb",
+      "description": "Captures non-linear BMI cost growth by adding a quadratic term (BMI\u00b2) alongside smoker, age, and BMI.",
+      "equation": "\u0177 = w\u2080 + w\u2081\u00b7smoker_norm + w\u2082\u00b7age_norm + w\u2083\u00b7bmi_norm + w\u2084\u00b7(bmi\u00b2)_norm",
+      "feature_names": [
+        "smoker",
+        "age",
+        "bmi",
+        "bmi_sq"
+      ],
+      "input_fields": [
+        "smoker",
+        "age",
+        "bmi"
+      ],
+      "derived_features": [
+        "bmi_sq = bmi ** 2"
+      ],
+      "learning_rate": 0.01,
+      "epochs": 5000,
+      "regularization": "none",
+      "alpha": 0.0,
+      "penalize_intercept": false,
+      "artifact_file": "polynomial.npz",
+      "metrics": {
+        "mse": 32750525.62,
+        "rmse": 5722.81,
+        "mae": 4143.81,
+        "r2": 0.795465
+      },
+      "train_metrics": {
+        "mse": 37978379.68,
+        "rmse": 6162.66,
+        "mae": 4336.92,
+        "r2": 0.734656
+      },
+      "weights": {
+        "bias": -0.0,
+        "smoker": 0.786697,
+        "age": 0.303539,
+        "bmi": 0.279531,
+        "bmi_sq": -0.11668
+      },
+      "sample_predictions": {
+        "non_smoker_30_24": 3992.01,
+        "smoker_45_32": 34144.05
+      }
+    },
+    {
+      "key": "ridge",
+      "name": "Ridge Regression (L2)",
+      "notebook": "7. Ridge_and_Lasso.ipynb",
+      "description": "L2-regularized multivariate regression (\u03bb = 0.1) to stabilize coefficients. Intercept term is unpenalized.",
+      "equation": "J(w) = MSE(w) + \u03bb\u00b7\u03a3w\u2c7c\u00b2  (j \u2265 1)",
+      "feature_names": [
+        "smoker",
+        "age",
+        "bmi"
+      ],
+      "input_fields": [
+        "smoker",
+        "age",
+        "bmi"
+      ],
+      "derived_features": [],
+      "learning_rate": 0.01,
+      "epochs": 4000,
+      "regularization": "ridge",
+      "alpha": 0.1,
+      "penalize_intercept": false,
+      "artifact_file": "ridge.npz",
+      "metrics": {
+        "mse": 34881495.24,
+        "rmse": 5906.06,
+        "mae": 4348.01,
+        "r2": 0.782156
+      },
+      "train_metrics": {
+        "mse": 38972635.44,
+        "rmse": 6242.81,
+        "mae": 4451.44,
+        "r2": 0.727709
+      },
+      "weights": {
+        "bias": -0.0,
+        "smoker": 0.714068,
+        "age": 0.275775,
+        "bmi": 0.152544
+      },
+      "sample_predictions": {
+        "non_smoker_30_24": 4861.17,
+        "smoker_45_32": 32108.96
+      }
+    },
+    {
+      "key": "lasso",
+      "name": "Lasso Regression (L1)",
+      "notebook": "7. Ridge_and_Lasso.ipynb",
+      "description": "L1-regularized multivariate regression via subgradient descent (\u03bb = 0.05) encouraging sparse weights. Intercept is unpenalized.",
+      "equation": "J(w) = MSE(w) + \u03bb\u00b7\u03a3|w\u2c7c|  (j \u2265 1)",
+      "feature_names": [
+        "smoker",
+        "age",
+        "bmi"
+      ],
+      "input_fields": [
+        "smoker",
+        "age",
+        "bmi"
+      ],
+      "derived_features": [],
+      "learning_rate": 0.01,
+      "epochs": 4000,
+      "regularization": "lasso",
+      "alpha": 0.05,
+      "penalize_intercept": false,
+      "artifact_file": "lasso.npz",
+      "metrics": {
+        "mse": 33512476.9,
+        "rmse": 5789.0,
+        "mae": 4150.16,
+        "r2": 0.790706
+      },
+      "train_metrics": {
+        "mse": 38353924.81,
+        "rmse": 6193.05,
+        "mae": 4312.02,
+        "r2": 0.732032
+      },
+      "weights": {
+        "bias": -0.0,
+        "smoker": 0.760691,
+        "age": 0.280511,
+        "bmi": 0.142083
+      },
+      "sample_predictions": {
+        "non_smoker_30_24": 4678.21,
+        "smoker_45_32": 33217.62
+      }
+    }
+  ]
+}

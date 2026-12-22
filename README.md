@@ -1,92 +1,41 @@
-#  Medical Insurance Cost Prediction
-### *Custom Regression Suite Built using numpy*
-## Team Members
-*  **Ritesh Chourasia**
-* **Pawan Kumar**
-*  **Rajdeep Ranjan**
+# Medical Insurance Cost Prediction Using Regression
 
----
+Lightweight Streamlit web application powered by the **custom NumPy batch gradient descent regression models** from the original academic project ([Ritesh-A2/Medical-Insurance-cost-prediction-using-regression](https://github.com/Ritesh-A2/Medical-Insurance-cost-prediction-using-regression)).
 
-##  Dataset Details
+All original Jupyter notebooks, datasets, and images are preserved untouched in `Medical-Insurance-cost-prediction-using-regression-main/`.
 
-The dataset used for this project is the **Medical Insurance Dataset**, sourced from [Kaggle](https://www.kaggle.com/datasets/mirichoi0218/insurance). It consists of 1,338 individual records and provides a real-world look at how demographic and health factors drive insurance costs.
+## Team Credits
+- **Ritesh Chourasia**
+- **Pawan Kumar**
+- **Rajdeep Ranjan**
 
-### **Dataset Statistics**
-* **Total Samples:** 1,338 records
-* **Total Features:** 6 Input features + 1 Target variable
-* **Missing Values:** None (Cleaned)
+## Models Included (Pure NumPy)
 
-### **Feature Breakdown**
-| Feature | Type | Description |
-| :--- | :--- | :--- |
-| **Age** | Numerical | Age of primary beneficiary. |
-| **BMI** | Numerical | Body mass index ($kg/m^2$). |
-| **Children** | Numerical | Number of children/dependents covered. |
-| **Sex** | Categorical | Gender (Encoded: `0` / `1`). |
-| **Smoker** | Categorical | Smoking status (Encoded: `0` / `1`). |
-| **Region** | Categorical | US residential area (Encoded: `0`, `1`, `2`, `3`). |
-| **Charges** | **Target** | Individual medical costs billed by health insurance. |
+Evaluated on a shared reproducible **80/20 split** (`seed=42`, `train=1,070`, `test=268`):
 
----
+| Model | Features Used | R² | RMSE (USD) | MSE |
+| :--- | :--- | ---: | ---: | ---: |
+| Simple Linear Regression | `smoker` | 0.6666 | $7,306.60 | 53,386,346.73 |
+| Multiple Linear Regression | `smoker`, `age`, `bmi` | 0.7952 | $5,726.33 | 32,790,902.07 |
+| **Polynomial Regression ★** | `smoker`, `age`, `bmi`, `bmi_sq` | **0.7955** | **$5,722.81** | **32,750,525.62** |
+| Ridge Regression (L2, λ=0.1) | `smoker`, `age`, `bmi` | 0.7822 | $5,906.06 | 34,881,495.24 |
+| Lasso Regression (L1, λ=0.05) | `smoker`, `age`, `bmi` | 0.7907 | $5,789.00 | 33,512,476.90 |
 
+## Run Locally
 
-##  Objective
-The goal of this project is to implement, analyze, and compare various **Linear Regression** models to predict medical insurance charges. 
+```powershell
+pip install -r requirements.txt
+python -m streamlit run app.py
+```
 
-> **Note:** regression models are implemented using NumPy.
----
+Open `http://localhost:8501`.
 
-##  Problem Statement
-Predict medical insurance costs (`charges`) based on personal and health-related attributes. We evaluate how different techniques—from simple gradients to L1/L2 regularization—handle the variance in healthcare data.
+## Deploy on Streamlit Community Cloud
 
----
+1. Push this repository to GitHub (keep the `models/` folder containing `*.npz` and `metadata.json`).
+2. Go to [share.streamlit.io](https://share.streamlit.io) → **New app**.
+3. Select this repo and set **Main file path** to `app.py`.
+4. Click **Deploy**.
 
-##  Dataset Description
-* **Name:** Medical Insurance Dataset (Kaggle)
-* **Target Variable:** `charges` (Continuous)
-* **Key Features:** `age`, `bmi`, `children`, and encoded categorical variables.
-* **Status:** Cleaned; no missing values; manual numerical encoding applied.
-
----
-
-##  Tools & Technologies
-* **Language:** Python 
-* **Platform:** Google Colab
-* **Libraries:** * `NumPy` (Math & Matrix operations)
-    * `Pandas` (Data handling)
-    * `Matplotlib` / `Seaborn` (Visualizations)
-
----
-
-##  Methodology
-The project follows a structured lifecycle:
-
-1. **Exploratory Data Analysis (EDA):** Heatmaps and distribution plots.
-2. **Simple Linear Regression:** Baseline model using a single feature.
-3. **Multiple Linear Regression:** Multi-feature model using **Gradient Descent**.
-4. **Polynomial Regression:** Capturing non-linear relationships.
-5. **Regularization:** * **Ridge (L2):** Reducing model variance.
-    * **Lasso (L1):** Feature importance and shrinkage.
-6. **Model Diagnostics:** Residual analysis and assumption validation.
-
----
-
-##  Evaluation Metrics
-All metrics were calculated manually using the following formulas:
-
-| Metric | Purpose |
-| :--- | :--- |
-| **MSE** | Mean Squared Error |
-| **RMSE** | Root Mean Squared Error |
-| **R² Score** | Coefficient of Determination |
-
----
-
-##  Key Observations
-* **Age & BMI:** Show the strongest positive correlation with insurance charges.
-* **Polynomial Fit:** Significantly improved performance over standard linear paths.
-* **Regularization:** Ridge stabilized coefficients while Lasso helped in identifying the most impactful features.
-
----
-
-
+## Disclaimer
+Predictions are USD estimates from historical US medical insurance data (`n=1,338`). They are for educational purposes only and are not actual insurance quotations or medical advice.
